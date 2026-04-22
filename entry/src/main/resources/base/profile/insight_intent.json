@@ -1,0 +1,18 @@
+{
+  "intents": [
+    {
+      "intentName": "play_music",
+      "domain": "media",
+      "description": "Open HarmonyBeats and continue local playback",
+      "parameters": [
+        {
+          "name": "songName",
+          "type": "string",
+          "required": false
+        }
+      ],
+      "targetBundle": "com.chinadbo.harmonybeats",
+      "targetAbility": "EntryAbility"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/MainPage",
+    "pages/PlayerPage",
+    "pages/AlbumDetailPage",
+    "pages/ArtistDetailPage",
+    "pages/PlaylistDetailPage",
+    "pages/SettingsPage"
+  ]
+}

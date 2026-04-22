@@ -1,0 +1,10 @@
+{
+  "color": [
+    { "name": "app_background", "value": "#1A1A2E" },
+    { "name": "app_primary", "value": "#E94560" },
+    { "name": "app_surface", "value": "#232340" },
+    { "name": "app_text_primary", "value": "#FFFFFF" },
+    { "name": "app_text_secondary", "value": "#B0B3C4" },
+    { "name": "app_divider", "value": "#2E2F4F" }
+  ]
+}

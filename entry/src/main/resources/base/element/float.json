@@ -1,0 +1,9 @@
+{
+  "float": [
+    { "name": "page_padding", "value": "16vp" },
+    { "name": "card_radius", "value": "20vp" },
+    { "name": "album_cover_large", "value": "240vp" },
+    { "name": "album_cover_small", "value": "72vp" },
+    { "name": "mini_player_height", "value": "72vp" }
+  ]
+}

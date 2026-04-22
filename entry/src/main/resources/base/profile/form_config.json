@@ -1,0 +1,20 @@
+{
+  "forms": [
+    {
+      "name": "playerWidget",
+      "displayName": "$string:widget_name",
+      "description": "$string:widget_desc",
+      "src": "./ets/widget/pages/PlayerWidget.ets",
+      "uiSyntax": "arkts",
+      "isDefault": true,
+      "type": "ArkTS",
+      "defaultDimension": "2*4",
+      "supportDimensions": [
+        "2*4"
+      ],
+      "updateEnabled": true,
+      "scheduledUpdateTime": "30",
+      "formConfigAbility": "EntryFormAbility"
+    }
+  ]
+}

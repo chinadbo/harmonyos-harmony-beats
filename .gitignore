@@ -1,0 +1,15 @@
+*.log
+*.tmp
+*.swp
+*.cache
+node_modules/
+local.properties
+.idea/
+.hvigor/
+build/
+**/build/
+**/.preview/
+*.p12
+*.p7b
+*.cer
+.DS_Store

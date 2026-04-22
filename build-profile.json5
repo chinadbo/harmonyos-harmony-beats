@@ -1,0 +1,53 @@
+{
+  "apiType": "stageMode",
+  "buildOption": {
+    "strictMode": {
+      "useNormalizedOHMUrl": true
+    }
+  },
+  "app": {
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ],
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "./signing/default_harmonybeats.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "${HARMONY_KEY_PASSWORD}",
+          "profile": "./signing/default_harmonybeats.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "./signing/default_harmonybeats.p12",
+          "storePassword": "${HARMONY_STORE_PASSWORD}"
+        }
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
